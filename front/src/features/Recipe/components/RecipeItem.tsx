@@ -17,7 +17,14 @@ const RecipeItem = ({ recipe }: Props) => {
     return (
         <Card
             onClick={() => navigate(`/recipes/${recipe._id}`)}
-            sx={{ cursor: 'pointer', display: 'flex', flexDirection: 'column', height: '100%', '&:hover': { boxShadow: 4 } }}
+            sx={{
+                cursor: 'pointer',
+                display: 'flex',
+                flexDirection: 'column',
+                maxWidth: 350,
+                height: '100%',
+                '&:hover': { boxShadow: 4 }
+        }}
         >
             {recipe.image && (
                 <CardMedia
@@ -27,7 +34,7 @@ const RecipeItem = ({ recipe }: Props) => {
                     alt={recipe.title}
                 />
             )}
-            <CardContent sx={{ flex: 1 }}>
+            <CardContent sx={{ flex: 1}}>
                 <Stack spacing={1}>
                     <Typography variant="h6" noWrap>
                         {recipe.title}

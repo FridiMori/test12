@@ -17,7 +17,6 @@ const Login = () => {
     const [state, setState] = useState<LoginMutation>({
         username: '',
         password: '',
-        email: '',
     });
 
     const inputChangeHandler = (e: ChangeEvent<HTMLInputElement>) => {
@@ -84,15 +83,6 @@ const Login = () => {
                         value={state.password}
                         onChange={inputChangeHandler}
                         autoComplete="current-password"
-                    />
-                    <TextField
-                        type="email"
-                        required
-                        label="email"
-                        name="email"
-                        value={state.email}
-                        onChange={inputChangeHandler}
-                        autoComplete="current-email"
                     />
                     <Button type="submit" fullWidth variant="contained" sx={{ mb: 2 }} loading={loading}>
                         Sign In

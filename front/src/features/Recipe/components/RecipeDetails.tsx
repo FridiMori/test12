@@ -20,6 +20,7 @@ import {
     Avatar,
 } from '@mui/material';
 import { selectUser } from '../../User/usersSlice';
+import CommentsSection from "../../Comment/components/CommentSection.tsx";
 
 const RecipeDetails = () => {
     const { id } = useParams<{ id: string }>();
@@ -156,6 +157,7 @@ const RecipeDetails = () => {
                         )}
 
                         <Divider />
+                        <CommentsSection recipeId={recipe._id}/>
                     </Stack>
                 </CardContent>
             </Card>

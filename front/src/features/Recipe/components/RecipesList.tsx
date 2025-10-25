@@ -40,7 +40,7 @@ const RecipesList = () => {
             <Typography variant="h4" mb={3}>
                 All Recipes
             </Typography>
-            <Grid container spacing={3}>
+            <Grid container spacing={3} alignItems="stretch">
                 {recipes.map(recipe => (
                     <Grid item xs={12} sm={6} md={4} key={recipe._id} {...({} as any)}>
                         <RecipeItem recipe={recipe} />

@@ -20,7 +20,7 @@ const AppToolbar = () => {
         <AppBar position="sticky" sx={{ mb: 2 }}>
             <Toolbar sx={{ justifyContent: 'space-between' }}>
                 <Typography variant="h6" component="div">
-                    <StyledLink to={'/'}>Bar</StyledLink>
+                    <StyledLink to={'/'}>Recipe Book</StyledLink>
                 </Typography>
                 <Box>{user ? <UserMenu user={user} /> : <AnonymousMenu />}</Box>
             </Toolbar>

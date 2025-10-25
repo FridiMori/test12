@@ -33,7 +33,6 @@ const UserSchema = new Schema<UserFields, UserModel, UserMethods>({
     },
     email:{
         type: String,
-        required: true,
         unique: true,
         trim: true,
         validate: {

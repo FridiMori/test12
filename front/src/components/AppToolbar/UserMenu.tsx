@@ -29,6 +29,11 @@ const UserMenu: FC<Props> = ({ user }) => {
         navigate(`/users/${user._id}`);
     };
 
+    const handleAddRecipe = () => {
+        handleClose();
+        navigate(`/recipes/new`);
+    };
+
     const avatarSrc = user.avatar ? `http://localhost:8000/${user.avatar}` : undefined;
     const avatarLetter = (user.displayName || user.username).charAt(0).toUpperCase();
 
@@ -85,6 +90,7 @@ const UserMenu: FC<Props> = ({ user }) => {
 
                 <MenuItem onClick={handleMyAccount}>My recipe book </MenuItem>
                 <MenuItem onClick={handleLogout}>Logout</MenuItem>
+                <MenuItem onClick={handleAddRecipe}>Add recipe</MenuItem>
             </Menu>
         </>
     );

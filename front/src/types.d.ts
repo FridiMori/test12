@@ -1,7 +1,6 @@
 export interface LoginMutation {
     username: string;
     password: string;
-    email: string;
 }
 
 export interface RegisterMutation {
