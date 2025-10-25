@@ -88,9 +88,9 @@ const UserMenu: FC<Props> = ({ user }) => {
                     </Stack>
                 </Stack>
 
+                <MenuItem onClick={handleAddRecipe}>Add recipe</MenuItem>
                 <MenuItem onClick={handleMyAccount}>My recipe book </MenuItem>
                 <MenuItem onClick={handleLogout}>Logout</MenuItem>
-                <MenuItem onClick={handleAddRecipe}>Add recipe</MenuItem>
             </Menu>
         </>
     );
