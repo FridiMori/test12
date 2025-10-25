@@ -14,3 +14,16 @@ export interface UserFields {
 export interface RequestWithUser extends Request {
     user: HydratedDocument<UserFields>
 }
+
+export interface Comment{
+    user: Types.ObjectId;
+    text: string;
+}
+
+export interface Recipes{
+    title: string;
+    recipe: string;
+    image: string;
+    author: Types.ObjectId;
+    comment?: Types.ObjectId;
+}
