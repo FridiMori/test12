@@ -34,6 +34,18 @@ const UserSchema = new Schema<UserFields, UserModel, UserMethods>({
     email:{
         type: String,
         required: true,
+        unique: true,
+        trim: true,
+        validate: {
+            validator: async function(value: string): Promise<boolean> {
+                if (!this.isModified('email')) {
+                    return true;
+                }
+                const user = await User.findOne({email: value});
+                return Boolean(!user);
+            },
+            message: 'This user is already registered'
+        }
     },
     password: {
         type: String,
@@ -42,12 +54,6 @@ const UserSchema = new Schema<UserFields, UserModel, UserMethods>({
     token: {
         type: String,
         required: true
-    },
-    role: {
-        type: String,
-        required: true,
-        default: 'user',
-        enum: ['user', 'admin']
     },
     avatar: String,
     displayName: String,

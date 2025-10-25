@@ -7,7 +7,7 @@ configDotenv();
 const config = {
     rootPath,
     publicPath: path.join(rootPath, 'public'),
-    db: 'mongodb://localhost/coctailsApp',
+    db: 'mongodb://localhost/recipeBook',
     google: {
         clientId: process.env.GOOGLE_CLIENT_ID,
         clientSecret: process.env.GOOGLE_CLIENT_SECRET,
