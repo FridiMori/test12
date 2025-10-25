@@ -62,10 +62,6 @@ const RecipeItem = ({ recipe }: Props) => {
                             By: {recipe.author.displayName || recipe.author.username}
                         </Typography>
                     </Box>
-
-                    <Typography variant="caption" color="text.secondary">
-                        {new Date(recipe.createdAt).toLocaleDateString()}
-                    </Typography>
                 </Stack>
             </CardContent>
         </Card>

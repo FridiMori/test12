@@ -1,4 +1,5 @@
-import { type FC, useState, type MouseEvent } from 'react';
+import
+{ type FC, useState, type MouseEvent } from 'react';
 import { Avatar, Button, Menu, MenuItem, Stack, Typography } from '@mui/material';
 import { useAppDispatch } from '../../app/hooks';
 import { logout } from '../../features/User/usersThunk';
@@ -25,7 +26,7 @@ const UserMenu: FC<Props> = ({ user }) => {
 
     const handleMyAccount = () => {
         handleClose();
-        navigate('/');
+        navigate(`/users/${user._id}`);
     };
 
     const avatarSrc = user.avatar ? `http://localhost:8000/${user.avatar}` : undefined;

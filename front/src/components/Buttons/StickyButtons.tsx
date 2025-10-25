@@ -22,7 +22,7 @@ const StickyButtons: FC = () => {
                 <Tooltip title="add recipe" arrow>
                     <Fab
                         color="primary"
-                        onClick={() => navigate('')}
+                        onClick={() => navigate('/recipes/new')}
                         size="medium"
                     >
                         <Add />
