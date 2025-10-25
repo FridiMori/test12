@@ -17,6 +17,10 @@ const CommentSchema = new mongoose.Schema<Comment>({
             message: 'User not found',
         }
     },
+    recipe: {
+        type: Schema.Types.ObjectId,
+        required: true
+    },
     text: {
         type: String,
         required: true

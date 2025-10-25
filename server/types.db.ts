@@ -17,6 +17,7 @@ export interface RequestWithUser extends Request {
 
 export interface Comment{
     user: Types.ObjectId;
+    recipe: Types.ObjectId;
     text: string;
 }
 
@@ -25,5 +26,4 @@ export interface Recipes{
     recipe: string;
     image: string;
     author: Types.ObjectId;
-    comment?: Types.ObjectId;
 }

@@ -1,6 +1,5 @@
 import mongoose, {model} from "mongoose";
 import User from "./User";
-import Comment from "./Comment";
 import {Recipes} from "../types.db";
 
 const Schema = mongoose.Schema;
@@ -29,18 +28,6 @@ const RecipeSchema = new Schema<Recipes>({
     recipe:{
         type: String,
         required: true,
-    },
-    comment:{
-        type: Schema.Types.ObjectId,
-        ref: "Comment",
-        validate: {
-            validator: async (value: mongoose.Types.ObjectId | null) => {
-                if (!value) return true;
-                const comment = await Comment.findById(value);
-                return Boolean(comment);
-            },
-            message: "Comment not found",
-        },
     },
 });
 
