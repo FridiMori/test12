@@ -21,6 +21,43 @@ export interface User {
     token: string;
     displayName: string;
 }
+export interface ApiRecipe {
+    _id: string;
+    author: {
+        _id: string;
+        username: string;
+        displayName?: string;
+        avatar?: string;
+    };
+    title: string;
+    recipe: string;
+    image: string;
+    createdAt: string;
+}
+
+export interface RecipeMutation {
+    title: string;
+    recipe: string;
+    image: File | null;
+}
+
+export interface ApiComment {
+    _id: string;
+    user: {
+        _id: string;
+        username: string;
+        displayName?: string;
+        avatar?: string;
+    };
+    recipe: string;
+    text: string;
+    createdAt?: string;
+}
+
+export interface CommentMutation {
+    recipe: string;
+    text: string;
+}
 
 export interface ValidationError {
     errors: {
